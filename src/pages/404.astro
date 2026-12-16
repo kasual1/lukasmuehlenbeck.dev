@@ -1,0 +1,22 @@
+---
+// Also needed for missing files: without this page, Cloudflare answers them with the home page and
+// status 200, and that answer can then be cached in place of a picture or a font.
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Page not found | lukasmuehlenbeck.dev" description="This page does not exist.">
+  <main>
+    <h1>Page not found</h1>
+    <p><a href="/">Back to the home page</a></p>
+  </main>
+</BaseLayout>
+
+<style>
+  main {
+    display: grid;
+    place-content: center;
+    min-height: 100dvh;
+    padding: 1.5rem;
+    text-align: center;
+  }
+</style>
